@@ -3,9 +3,21 @@
 Memory Allocators implements IMemAllocator, and are similar to BlockAllocators with one big difference:
 while BlockAllocators are limited to allocating memory in blocks of **fixed size**, MemoryAllocators can allocate memory of **variable size**.
 an underlying BlockAllocator is used to create something like virtual memory, which appears contiguous to the user but in fact may not be (and indeed is not in most implementations).
+Memory allocator also support realloc, which in most cases does not copy memory at all.
 
 == ChainedAllocator
+ChainedAllocator is a memory allocator which uses an internal linked list to create an allocation of arbitrary size by chaining several blocks from the underlying BlockAllocator.
+. For an allocation of size which is less than the underlying block size, a single block is allocated and the user have access to the entire block.
+. For an allocation bigger than the underlying block size, several blocks are chained, where each block contains a pointer to the next block in the list.
 
+if block size is B, 1/B of the block is wasted on overhead, which limits the maximum wasted memory for this allocator NUM_BLOCKS / BLOCK_SIZE, so for 100K blocks for 20 ints, 100K/20=5K ints will be wasted on overhead.
+
+Access time is linear (like a linked list), so this allocator is not good for random access - but if you always need to write and read the entire allocated memory, this is a simple and efficient allocator.
+ 
 == TreeAllocator
 
 == MultiSizeAllocator
+
+== Sample code
+You can see example usage https://github.com/omry/banana/blob/master/banana-tests/examples/banana/memory/malloc/MemoryAllocatorsExample.java[here]
+
