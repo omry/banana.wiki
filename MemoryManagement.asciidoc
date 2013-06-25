@@ -1,4 +1,3 @@
-== Memory Management in Banana
 There are two major problems with the Java memory model, one relevant for large servers and one relevant even to very small mobile devices.
 
 === GC is bad with dealing with a large number of objects
