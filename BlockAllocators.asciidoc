@@ -9,3 +9,7 @@ BlockAllocator class maintains a single int[] array, which means it's limited to
 Internally, a block allocator is nothing more than a linked list inside an array.
 the linked list holds the free records. when you call malloc(), an item from the head of the free list is returned. when you call free() the pointer you freed is returned to the free list.
 There is an additional water-mark which indicates how much of the array have been used so far: this prevent the need to initialize the entire free list upon construction of the BlockAllocator.
+
+== Sample code
+You can see example usage https://github.com/omry/banana/blob/master/banana-tests/examples/banana/memory/block/BlockAllocatorExample.java[here]
+
