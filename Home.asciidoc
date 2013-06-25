@@ -3,10 +3,12 @@
 Banana is a Java library for primitive data structures, which is based on it's own memory management system.
 To understand how Banana is special, you need to learn more about the memory management.
 
-. link:MemoryProblems:[What problems is the Banana memory management solving]
-. link:HowMemoryWorks:[How does it work]
-
-
+=== Memory Management
+. link:MemoryManagement[Memory Management] : What problems does the Banana memory management solves
+. link:BlockAllocators[Block Allocators] : What are block allocators
+. link:MemoryAllocators[Memory Allocators] : What are memory allocators
+ 
+=== Data structures
 .Banana provides the following primitive data structures:
 . link:LinkedList[LinkedList]  : A one directional linked list with variable size data links
 . DoubleLinkedList : A two directional linked list with variable size data links
