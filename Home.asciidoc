@@ -1,0 +1,11 @@
+:Version:    0.1
+== Banana
+Banana is a Java library for primitive data structures, which is based on it's own memory management system.
+
+.Banana provides the following primitive data structures:
+. link:LinkedList[LinkedList]  : A one directional linked list with variable size data links
+. DoubleLinkedList : A two directional linked list with variable size data links
+. HashMap : Hash map with long keys and variable length values
+. VarKeyHashMap : A map with variable length keys and values
+. Stack : A Stack
+. MultiStack : Multiple stacks in the same object
