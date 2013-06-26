@@ -19,6 +19,7 @@ But it's not really reliable: GC may choose to not run at all, and you can't eas
 === How does Banana solves those issues
 Banana is allocating an int[] array, and manages your content inside it. you get fully dynamic data structures with objects count which is at O(1) and not O(n).
 since you have a limited number of Java objects, you:
+
 . Reduce the load from on garbage collector, making your program fast even when it's using 100GB of ram.
 . Saves you a lot of memory, each Java Object have a fixed memory overhead (8-12 bytes minimum), multiply this by 100m objects, and you easily waste 800MB of memory.
 
