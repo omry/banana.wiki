@@ -4,9 +4,9 @@ an underlying BlockAllocator is used to create something like virtual memory, wh
 Memory allocator also support realloc, which in most cases does not copy memory at all.
 
 === Available MemoryAllocators
-* link:wiki/ChainedAllocator[ChainAllocator]
+* link:ChainedAllocator[ChainAllocator]
 * link:TreeAllocator[TreeAllocator]
-* link:wiki/MultiSizeAllocator[MultiSizeAllocator]
+* link:MultiSizeAllocator[MultiSizeAllocator]
 
 === Sample code
 You can see example usage https://github.com/omry/banana/blob/master/examples/src/net/yadan/banana/memory/malloc/MemoryAllocatorsExample.java[here]
