@@ -1,3 +1,5 @@
-== Sample code
-You can see example usage 
-https://github.com/omry/banana/blob/master/examples/src/net/yadan/banana/list/LinkedListExample.java[here]
+Banana's LinkedList is a real linked list, similar to Java's http://docs.oracle.com/javase/6/docs/api/java/util/LinkedList.html[java.util.LinkedList<E>].
+Unlike Java's LinkedList, Banana's LinkedList does not contain Objects, but instead of a more primitive list of memory blocks.
+The memory blocks of the LinkedList are allocated using the underlying IMemAllocator, which can allocate memory of arbitrary size.
+
+Sample code https://github.com/omry/banana/blob/master/examples/src/net/yadan/banana/list/LinkedListExample.java[here]
