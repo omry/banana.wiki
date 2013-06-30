@@ -1,4 +1,3 @@
-== TreeAllocator
 TreeAllocator is somewhat similar to the layout of a file in some file systems.
 There are index blocks and data blocks of fixed size (based on the underlying BlockAllocator).
 an index block knows how many leafs are in the tree it's the root of, and each leaf is a data block.
