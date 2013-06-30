@@ -5,12 +5,10 @@ while BlockAllocators are limited to allocating memory in blocks of **fixed size
 an underlying BlockAllocator is used to create something like virtual memory, which appears contiguous to the user but in fact may not be (and indeed is not in most implementations).
 Memory allocator also support realloc, which in most cases does not copy memory at all.
 
-
-link:wiki/ChainedAllocator[ChainAllocator]
- 
-=== TreeAllocator
-
-=== MultiSizeAllocator
+=== Available MemoryAllocators
+* link:wiki/ChainedAllocator[ChainAllocator]
+* link:wiki/TreeAllocator[TreeAllocator]
+* link:wiki/MultiSizeAllocator[MultiSizeAllocator]
 
 === Sample code
 You can see example usage https://github.com/omry/banana/blob/master/examples/src/net/yadan/banana/memory/malloc/MemoryAllocatorsExample.java[here]
