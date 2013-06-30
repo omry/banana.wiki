@@ -4,7 +4,7 @@ an underlying BlockAllocator is used to create something like virtual memory, wh
 Memory allocator also support realloc, which in most cases does not copy memory at all.
 
 === Available MemoryAllocators
-* link:ChainedAllocator[ChainAllocator]
+* link:ChainedAllocator[ChainedAllocator]
 * link:TreeAllocator[TreeAllocator]
 * link:MultiSizeAllocator[MultiSizeAllocator]
 
