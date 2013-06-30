@@ -1,0 +1,2 @@
+image:http://files.firefang.net/banana/Tree%20Allocator.png[TreeAllocator]
+image::http://files.firefang.net/banana/Tree%20Allocator.png[TreeAllocator]
