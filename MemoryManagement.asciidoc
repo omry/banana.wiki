@@ -7,7 +7,9 @@ The problem is that while your program starts nice and snappy, at some point you
 
 
 === Objects overhead
-Java is very wasteful, small objects have high memory overhead (compared to the data they hold). another problem is that it's actually very hard to tell how much memory your problem should be using.
+Java is very wasteful, small objects have high memory overhead (compared to the data they hold). 
+If we could somehow store our data without objects, we could save the memory overhead.
+A smaller problem is that it's actually very hard to tell how much memory your problem should be using.
 You can always try this little hack:
 [source,java]
 System.gc();
@@ -23,8 +25,11 @@ since you have a limited number of Java objects, you:
 . Reduce the load from on garbage collector, making your program fast even when it's using 100GB of ram.
 . Saves you a lot of memory, each Java Object have a fixed memory overhead (8-12 bytes minimum), multiply this by 100m objects, and you easily waste 800MB of memory.
 
+In addition, since all your data is basically sitting inside an int[] array, it's pretty easy to determine how much memory your program is using (And Banana data structures got calls to compute that).
+
 === A quick benchmark to demonstrate the point
-A simple benchmark pitching Banana VarKeyHashMap against standard Java Map<String, Long> with 10 million entries, and shows consumed memory and total benchmark time:
+A simple benchmark pitching Banana VarKeyHashMap against standard Java Map<String, Long> with 10 million entries, and shows consumed memory and total benchmark time.
+Keep in mind that the speed gap between Banana and Java becomes more pronounced the more objects you have.
 ----
 Memory used by Java map : 1,208,147,096 (based on what Java runtime is reporting)
 Time took for Java benchmark: 17997 ms
