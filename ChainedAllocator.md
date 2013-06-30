@@ -5,3 +5,5 @@ ChainedAllocator is a memory allocator which uses an internal linked list to cre
 if block size is B, 1/B of the block is wasted on overhead, which limits the maximum wasted memory for this allocator NUM_BLOCKS / BLOCK_SIZE, so for 100K blocks for 20 ints, 100K/20=5K ints will be wasted on overhead.
 
 Access time is linear (like a linked list), so this allocator is not good for random access - but if you always need to write and read the entire allocated memory, this is a simple and efficient allocator.
+
+![Chained Allocator](http://files.firefang.net/banana/Chained%20Allocator.png)
