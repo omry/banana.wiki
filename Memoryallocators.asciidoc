@@ -1,5 +1,3 @@
-== Memory Allocators
-
 Memory Allocators implements IMemAllocator, and are similar to BlockAllocators with one big difference:
 while BlockAllocators are limited to allocating memory in blocks of **fixed size**, MemoryAllocators can allocate memory of **variable size**.
 an underlying BlockAllocator is used to create something like virtual memory, which appears contiguous to the user but in fact may not be (and indeed is not in most implementations).
