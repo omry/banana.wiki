@@ -5,7 +5,7 @@ Memory allocator also support realloc, which in most cases does not copy memory 
 
 === Available MemoryAllocators
 * link:wiki/ChainedAllocator[ChainAllocator]
-* link:wiki/TreeAllocator[TreeAllocator]
+* link:TreeAllocator[TreeAllocator]
 * link:wiki/MultiSizeAllocator[MultiSizeAllocator]
 
 === Sample code
