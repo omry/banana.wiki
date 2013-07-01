@@ -4,8 +4,8 @@ Banana is a Java library for primitive data structures, which is based on it's o
 To understand how Banana is special, you need to learn more about the memory management.
 
 === Memory Management
-. link:wiki/MemoryManagement[Memory Management] : What problems does the Banana memory management solves
-. link:wiki/BlockAllocators[Block Allocators] : What are block allocators
+. link:wiki/Memory-Management[Memory Management] : What problems does the Banana memory management solves
+. link:wiki/Block-Allocators[Block Allocators] : What are block allocators
 . link:wiki/Memory-Allocators[Memory Allocators] : What are memory allocators
  * link:wiki/ChainedAllocator[ChainedAllocator]
  * link:wiki/TreeAllocator[TreeAllocator]
