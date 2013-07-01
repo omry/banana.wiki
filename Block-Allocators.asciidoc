@@ -1,6 +1,8 @@
 Block Allocators are the fundamental memory management unit in Banana, it holds an int[] array that is broken into logical blocks of **fixed** size. the user can call malloc() to receive a pointer, use that pointer to write and read data into the BlockAllocator and eventually call free(pointer) to free the memory.
 Note that BlockAllocator can be configured to grow if more memory is needed without invalidating existing pointers.
 
+image::http://files.firefang.net/banana/Block%20Allocator.png[Block Allocator]
+
 == BigBlockAllocator
 BlockAllocator class maintains a single int[] array, which means it's limited to 2^31^ (2 billion) integers (per Java language limitation). if you need more memory you can use BigBlockAllocator which implements the same interface, but maintains a array of int[] arrays. the only limitation is that you can't allocator more than 2^31^ blocks, but the actual memory those blocks can address depends on the block size - so in effect you gain access to unlimited amounts of memory.
 
