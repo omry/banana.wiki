@@ -7,7 +7,10 @@ To understand how Banana is special, you need to learn more about the memory man
 . link:wiki/MemoryManagement[Memory Management] : What problems does the Banana memory management solves
 . link:wiki/BlockAllocators[Block Allocators] : What are block allocators
 . link:wiki/Memory-Allocators[Memory Allocators] : What are memory allocators
- 
+ * link:ChainedAllocator[ChainedAllocator]
+ * link:TreeAllocator[TreeAllocator]
+ * link:MultiSizeAllocator[MultiSizeAllocator]
+
 === Data structures
 .Banana provides the following primitive data structures:
 . link:wiki/Linkedlist[LinkedList/DoubleLinkedList]  : linked list with variable size data links
