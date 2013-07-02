@@ -1,0 +1,13 @@
+[options="header"]
+|=======================
+|                             | TreeAllocator| ChainedAllocator | MultiSizeAllocator
+|Small allocations minimum    | 1 Block      | 1 Block          | 1 Block of the smallest size
+|Maximum allocation size      | Unlimited    | Unlimited        | Currently defined by biggest size
+|Random access efficiency     | O(Log(N))    | O(N)             | O(1)
+|=======================
+
+++++
+<script type="text/javascript">
+alert('aaa');
+</script>
+++++
