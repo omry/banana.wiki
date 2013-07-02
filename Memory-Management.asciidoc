@@ -6,7 +6,7 @@ Typically, Java code is using a lot of objects, and to really utilize this kind 
 The problem is that while your program starts nice and snappy, at some point you hit an invisible wall that slows it to a grinding halt. the problem is that the Garbage collector full cycles takes a lot of time to just traverse all your objects and figuring out which of them can be freed (even if there is nothing to free!).
 
 
-=== Objects overhead
+=== Java Objects overhead is wasting a lot of memory
 Java is very wasteful, small objects have high memory overhead (compared to the data they hold). 
 If we could somehow store our data without objects, we could save the memory overhead.
 A smaller problem is that it's actually very hard to tell how much memory your problem should be using.
