@@ -4,9 +4,11 @@ an index block knows how many leafs are in the tree it's the root of, and each l
 
 === When to use TreeAllocator
 Set/Get access time is O(log(N)), where n is the size of the block. on the other hand - the overhead is somewhat larger than the overhead of the ChainedAllocator, but still not much more from 1/K.
-Use this allocator if:
+For allocations of up to a single block, one block will be allocated (100% memory efficiency).
+Use this allocator if one of the following holds true:
 
-* You will be doing a lot of random access into the memory.
+* You will only be allocating blocks which are smaller or equal of the underlying block size.
+* You will be doing a lot of random access into multi-block allocations
 * You cannot predict the typical size or sizes of the allocations.
 
 === How it works
