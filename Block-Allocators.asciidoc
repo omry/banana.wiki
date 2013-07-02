@@ -2,7 +2,8 @@ Block Allocators are the fundamental memory management unit in Banana, it holds 
 Note that BlockAllocator can be configured to grow if more memory is needed without invalidating existing pointers.
 
 === BigBlockAllocator
-BlockAllocator class maintains a single int[] array, which means it's limited to 2^31^ (2 billion) integers (per Java language limitation). if you need more memory you can use BigBlockAllocator which implements the same interface, but maintains a array of int[] arrays. the only limitation is that you can't allocator more than 2^31^ blocks, but the actual memory those blocks can address depends on the block size - so in effect you gain access to unlimited amounts of memory.
+BlockAllocator class maintains a single int[] array, which means it's limited to 2^31^ (2 billion) integers (per Java language limitation). if you need more memory you can use BigBlockAllocator which implements the same interface, but allocating an array of int[] arrays. 
+Since Banana addressing schema is by block number and not block offset, in effect you can access 2^31^ blocks, where block size is arbitrary - essentially providing you potential access to unlimited amounts of memory.
 
 === How it works?
 Internally, a block allocator is nothing more than a linked list inside an array.
