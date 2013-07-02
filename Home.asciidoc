@@ -10,6 +10,7 @@ To understand how Banana is special, you need to learn more about the memory man
  * link:wiki/ChainedAllocator[ChainedAllocator]
  * link:wiki/TreeAllocator[TreeAllocator]
  * link:wiki/MultiSizeAllocator[MultiSizeAllocator]
+ * link:wiki/Memory-Allocators-Comparison[Which MemoryAllocator should I use?]
 
 === Data structures
 .Banana provides the following primitive data structures:
