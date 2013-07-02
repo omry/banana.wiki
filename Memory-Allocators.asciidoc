@@ -7,6 +7,7 @@ Memory allocator also support realloc, which in most cases does not copy memory 
 * link:ChainedAllocator[ChainedAllocator]
 * link:TreeAllocator[TreeAllocator]
 * link:MultiSizeAllocator[MultiSizeAllocator]
+* link:wiki/Memory-Allocators-Comparison[Which MemoryAllocator should I use?]
 
 === Sample code
 You can see example usage https://github.com/omry/banana/blob/master/examples/src/net/yadan/banana/memory/malloc/MemoryAllocatorsExample.java[here]
