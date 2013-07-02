@@ -2,4 +2,10 @@ TreeAllocator is somewhat similar to the layout of a file in some file systems.
 There are index blocks and data blocks of fixed size (based on the underlying BlockAllocator).
 an index block knows how many leafs are in the tree it's the root of, and each leaf is a data block.
 
+=== When to use TreeAllocator
+Set/Get access time is O(log(N)), where n is the size of the block. on the other hand - the overhead is somewhat larger than the overhead of the ChainedAllocator, but still not much more from 1/K.
+Use this allocator if:
+ * You will be doing a lot of random access into the memory.
+ * You cannot predict the typical size or sizes of the allocations.
+
 image::http://files.firefang.net/banana/Tree%20Allocator.png[TreeAllocator]
