@@ -3,7 +3,7 @@ There are index blocks and data blocks of fixed size (based on the underlying Bl
 an index block knows how many leafs are in the tree it's the root of, and each leaf is a data block.
 
 === When to use TreeAllocator
-Set/Get access time is O(log(N)), where n is the size of the block. on the other hand - the overhead is somewhat larger than the overhead of the ChainedAllocator, but still not much more from 1/K.
+Random access time is O(log(N)), where N is the size allocation. on the other hand - the overhead is somewhat larger than the overhead of the ChainedAllocator, but still not much more from 1/K.
 For allocations of up to a single block, one block will be allocated (100% memory efficiency).
 Use this allocator if one of the following holds true:
 
