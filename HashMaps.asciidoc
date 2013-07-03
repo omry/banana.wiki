@@ -1,5 +1,10 @@
 HashMap is similar to Java's HashMap. basically - it's implemented as an array of linked lists, where the key and a value will be written to a record of a particular list if the key hashes to the list index.
 
+.Banana supports two types of hash maps:
+ * link:https://github.com/omry/banana/blob/master/banana/src/net/yadan/banana/map/HashMap.java[HashMap], which has a long key and a variable length value.
+ * link:https://github.com/omry/banana/blob/master/banana/src/net/yadan/banana/map/VarKeyHashMap.java[VarKeyHashMap], which has a variable length key and a variable length value.
+
+.Notes:
  * HashMap maps a long key to a value of arbitrary size, as demonstrated by the diagram below.
  * If a map load becomes higher than the load factor (usually 75%), the map size will be increased and the map will be rehashed. this is an O(n) operation (n is the number of records in the map) so if you know your map size in advance it's best to tune the size and the load factor to values which will not trigger a rehash.
  * There is another variant of the HashMap, where the key itself can be of variable size (VarKeyHashMap). use it if long is will not hold your keys.
