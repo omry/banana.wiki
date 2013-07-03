@@ -13,8 +13,6 @@ To understand how Banana is special, you need to learn more about the memory man
 
 === Data structures
 .Banana provides the following primitive data structures:
-. link:wiki/Linkedlist[LinkedList/DoubleLinkedList]  : linked list with variable size data links
-. link:wiki/HashMap[HashMap] : Hash map with long keys and variable length values
-. VarKeyHashMap : A map with variable length keys and values
-. Stack : A Stack
-. MultiStack : Multiple stacks in the same object
+. link:wiki/Linkedlist[LinkedList/DoubleLinkedList]  : Single and Double linked lists
+. link:wiki/HashMaps[Hash Maps] : HashMaps (fixed size key and variable size key)
+. Stacks : Stack and MultiStack
