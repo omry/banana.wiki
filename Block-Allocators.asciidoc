@@ -1,4 +1,4 @@
-Block Allocators are the fundamental memory management unit in Banana, it holds an int[] that is broken into logical blocks of **fixed** size. the user can call **malloc()** to receive a pointer to a block, then use that pointer to write and read data into the BlockAllocator and eventually call **free(pointer)** to free the memory.
+Block Allocators are the fundamental memory management unit in Banana, a BlockAllocator holds an array of elements that which are logically broken into blocks of **fixed** size. the user can call **malloc()** to receive a pointer to a block, then use that pointer to write and read data into the BlockAllocator and eventually call **free(pointer)** to free the memory.
 Note that BlockAllocator can be configured to grow if more memory is needed without invalidating existing pointers.
 
 === BigBlockAllocator
