@@ -1,10 +1,10 @@
-There are two major problems with the Java memory model, one relevant for large servers and one relevant even to very small mobile devices.
+There are two major problems with the Java memory model which are at the opposite ends of the spectrum:+
+One relevant for large servers and one relevant even to very small mobile devices.
 
-=== GC is bad with dealing with a large number of objects
-Memory is becoming cheaper and cheaper, and it's not uncommon to see servers with 144GB, or even 256GB of RAM these days.
-Typically, Java code is using a lot of objects, and to really utilize this kind of memory you often end up with many millions of objects.
-The problem is that while your program starts nice and snappy, at some point you hit an invisible wall that slows it to a grinding halt. the problem is that the Garbage collector full cycles takes a lot of time to just traverse all your objects and figuring out which of them can be freed (even if there is nothing to free!).
-
+=== Java is slow when dealing with a large number of objects
+Java wouldn't be Java without Garbage collection, but there is a problem more and more people are seeing as memory becomes more abundant.
+It's not uncommon to see servers with 144GB, or even 256GB of RAM these days, to really utilize that kind of memory you usually end up with tens or hundreds of millions of objects.
+At the beginning your program nice and snappy, but as it gains more live objects, there will be a time when it becomes slow. at that point the more objects you add the slower it gets - until it's literally not moving. The problem is that the Garbage collector full cycles takes a lot of time to just traverse all your objects and figuring out which of them can be freed (even if there is nothing to free!).
 
 === Java Objects overhead is wasting a lot of memory
 Java is very wasteful, small objects have high memory overhead (compared to the data they hold). 
