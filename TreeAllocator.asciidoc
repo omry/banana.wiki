@@ -12,4 +12,4 @@ Use this allocator if one of the following holds true:
 * You cannot predict the typical size or sizes of the allocations.
 
 === How it works
-image::http://files.firefang.net/banana/Tree%20Allocator.png[TreeAllocator]
+image::https://raw.github.com/wiki/omry/banana/images/Tree%20Allocator.png[TreeAllocator]

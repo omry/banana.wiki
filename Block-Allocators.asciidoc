@@ -10,7 +10,7 @@ Internally, a block allocator is nothing more than a linked list inside an array
 the linked list holds the free records. when you call malloc(), an item from the head of the free list is returned. when you call free() the pointer you freed is returned to the free list.
 There is an additional water-mark which indicates how much of the array have been used so far: this eliminates the need to initialize the entire free list upon construction of the BlockAllocator.
 
-image::http://files.firefang.net/banana/Block%20Allocator.png[Block Allocator]
+image::https://raw.github.com/wiki/omry/banana/images/Block%20Allocator.png[Block Allocator]
 
 === Sample code
 You can see example usage 

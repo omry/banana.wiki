@@ -16,4 +16,4 @@ HashMap is similar to Java's HashMap. basically - it's implemented as an array o
 === Diagram
 The diagram below demonstrate the logical and physical layout of a HashMap using a link:TreeAllocator[TreeAllocator] as the underlying memory allocator.
 
-image::http://files.firefang.net/banana/HashMap.png[HashMap]
+image::https://raw.github.com/wiki/omry/banana/images/HashMap.png[HashMap]
