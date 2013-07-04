@@ -18,5 +18,5 @@ To understand how Banana is special, you need to learn more about the memory man
 . Stacks : Stack and MultiStack
 
 === Banana vs other primitive collections library
-. link:wiki/FeaturesTable[Features table]  : Table showing advantages of Banana over other primitive collections library.
+. link:wiki/Features-Table[Features table]  : Table showing advantages of Banana over other primitive collections library.
 
