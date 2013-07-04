@@ -13,3 +13,7 @@ Use this allocator if one of the following holds true:
 
 === How it works
 image::https://raw.github.com/wiki/omry/banana/images/Tree%20Allocator.png[TreeAllocator]
+
+== Realloc
+The diagram below illustrates the the logical layout of an allocation with block size of 3 as the allocating grows using realloc.
+image::https://raw.github.com/wiki/omry/banana/images/TreeAllocator%20-%20realloc.png[Realloc]
