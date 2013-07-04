@@ -8,8 +8,7 @@ For allocations of up to a single block, one block will be allocated (100% memor
 Use this allocator if one of the following holds true:
 
 * You will only be allocating blocks which are smaller or equal of the underlying block size.
-* You will be doing a lot of random access into multi-block allocations
-* You cannot predict the typical size or sizes of the allocations.
+* You will be doing a lot of random access into multi-block allocations and you cannot predict the typical size or sizes of the allocations.
 
 === How it works
 image::https://raw.github.com/wiki/omry/banana/images/Tree%20Allocator.png[TreeAllocator]
