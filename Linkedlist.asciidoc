@@ -4,4 +4,4 @@ Physically, all those records exists within a single IMemAllocator (which means 
 
 Sample code https://github.com/omry/banana/blob/master/examples/src/net/yadan/banana/list/LinkedListExample.java[here]
 
-image::http://files.firefang.net/banana/LinkedList.png[Chained Allocator]
+image::https://raw.github.com/wiki/omry/banana/images/LinkedList.png[Chained Allocator]
