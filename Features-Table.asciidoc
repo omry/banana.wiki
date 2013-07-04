@@ -1,0 +1,12 @@
+The table below outlines where Banana is better than other similar libraries, it does not attempt to be an objective comparison, you will have to decide for yourself which library better suites your need.  
+
+[options="header"]
+|=======================
+|                             | Banana                 | FastUtil               | Trove
+| Jar size                    | *70k* (Currently)      | *16.7MB* (Version 6.5.4) |  *3MB* (Version 3.03)
+| Memory management           | Several unique classes | No (Relying on Java)| No (Relying on Java)
+| Primitive linked list       | LinkedList, DoubleLinkedList|NO|None primitive impl, requires implementing a special interface.
+| Easy to implement dynamic data structures without incurring Objects overhead|Yes|No|No
+| Variable size values in a HashMap without incurring Objects overhead | Yes, HashMap and VarKeyHashMap|No|No
+| Variable size keys in a HashMap without incurring Objects overhead | Yes, VarKeyHashMap|No|No
+|========================
