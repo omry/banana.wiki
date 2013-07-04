@@ -8,4 +8,4 @@ Due to the linked-list nature of the memory, ChainedAllocator should be used onl
 * The memory efficiency of this allocator is very good, for a block of size K, 1/K is wasted for each block.
 Dor example, for 100K blocks for 20 elements, 100K/20=5K elements will be wasted on overhead
 
-image::http://files.firefang.net/banana/Chained%20Allocator.png[Chained Allocator]
+image::https://raw.github.com/wiki/omry/banana/images/Chained%20Allocator.png[Chained Allocator]
