@@ -1,4 +1,4 @@
-Memory Allocators implements IMemAllocator, and are similar to BlockAllocators with one big difference:
+Memory Allocators implements [https://github.com/omry/banana/blob/master/banana/src/net/yadan/banana/memory/IMemAllocator.java]IMemAllocator, and are similar to BlockAllocators with one big difference:
 while BlockAllocators are limited to allocating memory in blocks of **fixed size**, MemoryAllocators can allocate memory of **variable size**.
 an underlying BlockAllocator is used to create something like virtual memory, which appears contiguous to the user but in fact may not be (and indeed is not in most implementations).
 Memory allocator also support realloc, which in most cases does not copy memory at all.
