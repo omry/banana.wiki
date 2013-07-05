@@ -9,3 +9,6 @@ Due to the linked-list nature of the memory, ChainedAllocator should be used onl
 Dor example, for 100K blocks for 20 elements, 100K/20=5K elements will be wasted on overhead
 
 image::https://raw.github.com/wiki/omry/banana/images/Chained%20Allocator.png[Chained Allocator]
+
+=== Sample code
+You can see example usage https://github.com/omry/banana/blob/master/examples/src/net/yadan/banana/memory/malloc/MemoryAllocatorsExample.java[here]
