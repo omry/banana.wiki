@@ -1,6 +1,6 @@
 [options="header"]
 |=======================
-|                             | link:wiki/TreeAllocator[TreeAllocator]| link:wiki/ChainedAllocator[ChainedAllocator] | link:wiki/MultiSizeAllocator[MultiSizeAllocator
+|                             | link:TreeAllocator[TreeAllocator]| link:ChainedAllocator[ChainedAllocator] | link:MultiSizeAllocator[MultiSizeAllocator
 ]
 |Small allocations minimum    | 1 Block      | 1 Block          | 1 Block of the smallest size
 |Maximum allocation size                     | Unlimited    | Unlimited        | 1 Block of largest size
