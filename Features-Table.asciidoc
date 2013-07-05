@@ -8,5 +8,5 @@ The table below outlines where Banana is better than other similar libraries, it
 | Primitive linked list       | LinkedList, DoubleLinkedList|No|Non-primitive impl, requires implementing a special interface.
 | Easy to implement dynamic new data structures without incurring Objects overhead (I am planing a Tree, a Set and maybe RedBlackTree) |Yes|No|No
 | Variable size values in a HashMap without incurring Objects overhead | Yes, HashMap and VarKeyHashMap|No|No
-| Variable size keys in a HashMap without incurring Objects overhead | Yes, VarKeyHashMap|No|No
+| Variable size keys in a HashMap without incurring Objects overhead | Yes, VarKeyHashMap|Yes (it seems)|No
 |========================
