@@ -16,7 +16,7 @@ HashMap is similar to Java's HashMap. logically it's implemented as an array of 
 == Benchmarks ==
 Benchmarking a map depends on a lot of small details, so it's important to try to understand a benchmark before taking the results at face value.
 
-* link:Long-to-fixed-size-object-benchmark[LongToFixedSizeObjectBenchmark]: Banana vs Java vs FastUtil map, mapping long to an Object of fixed size
+* link:Long-to-fixed-size-object-benchmark[Long to fixed size object benchmark]: Banana vs Java vs FastUtil map, mapping long to an Object of fixed size
 
 === Diagram
 The diagram below demonstrate the logical and physical layout of a HashMap using a link:TreeAllocator[TreeAllocator] as the underlying memory allocator.
