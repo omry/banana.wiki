@@ -1,6 +1,7 @@
 [options="header"]
 |=======================
-|                             | TreeAllocator| ChainedAllocator | MultiSizeAllocator
+|                             | link:TreeAllocator[TreeAllocator]| link:ChainedAllocator[ChainedAllocator] | link:MultiSizeAllocator[MultiSizeAllocator
+]
 |Small allocations minimum    | 1 Block      | 1 Block          | 1 Block of the smallest size
 |Maximum allocation size                     | Unlimited    | Unlimited        | 1 Block of largest size
 |Random access efficiency (setInt/getInt etc)  | O(Log(N))    | O(N)             | O(1)
