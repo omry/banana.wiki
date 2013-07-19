@@ -1,5 +1,5 @@
 == Benchmarks ==
-Benchmarking a map depends on a lot of small details, so it's important to try to understand a benchmark before taking the results at face value.
+Benchmarking depends on a lot of small details, so it's important to try to understand a benchmark before taking the results at face value.
 
 === HashMap === 
 * link:Long-to-fixed-size-object-benchmark[Long to fixed size object benchmark]: Banana vs Java vs FastUtil map, mapping long to an Object of fixed size
