@@ -21,7 +21,7 @@ in addition, the fact that there are no java Objects int he Banana map means tha
 
 === Charts ===
 All benchmarks ran inside a newly spawned JVM. there was a warmup round prior to each one.
-Numbers collected are average of a full run, so this represents 55 warmups and 55 actual benchmarks for each map (total of 330 benchmarks).
+Numbers collected are average of a full run, so this represents 11 warmups and 11 actual benchmarks for each map (total of 66 benchmarks).
 
 image::https://raw.github.com/wiki/omry/banana/images/benchmark/map/mixed.png[Insert+Get rate]
 image::https://raw.github.com/wiki/omry/banana/images/benchmark/map/insert.png[Insert Rate]
