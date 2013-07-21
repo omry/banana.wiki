@@ -19,6 +19,10 @@ Benchmark source code is https://github.com/omry/banana/blob/master/misc/src/net
 Banana is demonstrating fast and stable performance where other maps performance degrades quickly as more objects are added to them.
 in addition, the fact that there are no java Objects int he Banana map means that we are not paying the fixed memory overhead for Objects, resulting in much better memory usage for the Banana map.
 
+=== Charts ===
+All benchmarks ran inside a newly spawned JVM. there was a warmup round prior to each one.
+Numbers collected are average of a full run, so this represents 55 benchmarks and 55 actual benchmarks.
+
 image::https://raw.github.com/wiki/omry/banana/images/benchmark/map/mixed.png[Insert+Get rate]
 image::https://raw.github.com/wiki/omry/banana/images/benchmark/map/insert.png[Insert Rate]
 image::https://raw.github.com/wiki/omry/banana/images/benchmark/map/get.png[Get Rate]
