@@ -1,0 +1,24 @@
+This benchmark is based on an actual real world case.
+The logical data in the maps is the contains the following 28 bytes of data:
+[source,Java]
+----
+class JavaObject {
+  long session_id;
+  int ipv6[] = new int[4];
+  short port;
+  short type;
+
+  JavaObject(long sid) {
+    session_id = sid;
+  }
+}
+----
+The benchmark is comparing a Java HashMap<Long, JavaObject>, a FastUtil Long2ObjectOpenHashMap<JavaObject> and Banana HashMap with block sizes which are optimal for this use case.
+Benchmark source code is https://github.com/omry/banana/blob/master/misc/src/net/yadan/banana/map/LongToFixedSizeObjectBenchmark.java[here].
+
+Banana is demonstrating fast and stable performance where other maps performance degrades quickly as more objects are added to them.
+in addition, the fact that there are no java Objects int he Banana map means that we are not paying the fixed memory overhead for Objects, resulting in much better memory usage for the Banana map.
+
+image::https://raw.github.com/wiki/omry/banana/images/MapInsertRate.png[Maps Insert Rate]
+
+image::https://raw.github.com/wiki/omry/banana/images/MemoryUsageVsJavaMap.png[Memory usage]

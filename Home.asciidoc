@@ -19,4 +19,5 @@ To understand how Banana is special, you need to learn more about the memory man
 
 === Banana vs other primitive collections library
 . link:wiki/Features-Table[Features table]  : Table showing advantages of Banana over other primitive collections library.
+. link:wiki/Benchmarks[Benchmarks] : Banana benchmarks
 
