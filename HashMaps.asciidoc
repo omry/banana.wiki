@@ -12,6 +12,7 @@ HashMap is similar to Java's HashMap. logically it's implemented as an array of 
 === Usage example:
 * https://github.com/omry/banana/blob/master/examples/src/net/yadan/banana/map/HashMapExample.java[HashMap Example]
 * https://github.com/omry/banana/blob/master/examples/src/net/yadan/banana/map/VarKeyHashMapExample.java[VarKeyHashMap Example]
+* https://github.com/omry/banana/blob/master/examples/src/net/yadan/banana/map/FormattingMapElements.java[Formatting elements for easier debugging]
 
 == Benchmarks ==
 Benchmarking a map depends on a lot of small details, so it's important to try to understand a benchmark before taking the results at face value.
