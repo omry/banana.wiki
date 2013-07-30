@@ -16,6 +16,7 @@ To understand how Banana is special, you need to learn more about the memory man
 . link:wiki/Linkedlist[LinkedList/DoubleLinkedList]  : Single and Double linked lists
 . link:wiki/HashMaps[Hash Maps] : HashMaps (fixed size key and variable size key)
 . link:wiki/Stack[Stack] : a simple stack
+. link:wiki/LRU[LRU] : Primitive LRU Cache
 
 === Banana vs other primitive collections library
 . link:wiki/Features-Table[Features table]  : Table showing advantages of Banana over other primitive collections library.
