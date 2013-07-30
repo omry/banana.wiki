@@ -1,0 +1,8 @@
+The LRU cache supports 4 types of data:
+
+. Object : Java Objects
+. Int : java primitive int (4 bytes)
+. Long : java primitive long (8 bytes)
+. No data: useful in some weird cases
+
+Usage https://raw.github.com/omry/banana/master/examples/src/net/yadan/banana/utils/LRUExample.java[example]
