@@ -3,9 +3,7 @@ Unlike Java's LinkedList, Banana's LinkedList does not contain Objects, but inst
 Physically, all those records exists within a single IMemAllocator (which means in most cases they all exists within a single int[] Object). +
 
 === Usage examples ===
-Sample code https://github.com/omry/banana/blob/master/examples/src/net/yadan/banana/list/LinkedListExample.java[here]
-
-* https://github.com/omry/banana/blob/master/examples/src/net/yadan/banana/map/VarKeyHashMapExample.java[VarKeyHashMap Example]
+* https://github.com/omry/banana/blob/master/examples/src/net/yadan/banana/list/LinkedListExample.java[LinkedList example]
 * https://github.com/omry/banana/blob/master/examples/src/net/yadan/banana/list/FormattingListElements.java[Formatting elements for easier debugging]
 
 === Diagram ===
