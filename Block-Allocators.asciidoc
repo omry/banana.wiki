@@ -5,7 +5,7 @@ Note that BlockAllocator can be configured to grow if more memory is needed with
 BlockAllocator class maintains a single int[], which means it's limited to 2^31^ (2 billion) integers (per Java language limitation). if you need more memory you can use BigBlockAllocator which implements the same interface, but allocating an array of arrays of ints (int[][]). this allows BigBlogAllocator to access much more memory by holding multiple arrays of 2^31^ ints. 
 Since Banana addressing schema is by block number and not block offset, in effect you can access 2^31^ blocks, where block size is arbitrary - virtually providing access to unlimited amounts of memory.
 
-=== How it works?
+=== How does it work?
 Internally, a block allocator is nothing more than a linked list inside an array.
 the linked list holds the free records. when you call malloc(), an item from the head of the free list is returned. when you call free() the pointer you freed is returned to the free list.
 There is an additional water-mark which indicates how much of the array have been used so far: this eliminates the need to initialize the entire free list upon construction of the BlockAllocator.
