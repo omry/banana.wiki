@@ -17,7 +17,7 @@ The benchmark is comparing a Java HashMap<Long, JavaObject>, a FastUtil Long2Obj
 Benchmark source code is https://github.com/omry/banana/blob/master/misc/src/net/yadan/banana/map/LongToFixedSizeObjectBenchmark.java[here].
 
 Banana is demonstrating fast and stable performance where other maps performance degrades quickly as more objects are added to them.
-in addition, the fact that there are no java Objects int he Banana map means that we are not paying the fixed memory overhead for Objects, resulting in much better memory usage for the Banana map.
+in addition, the fact that there are no java Objects in the Banana map means that we are not paying the fixed memory overhead for Objects, resulting in much better memory usage for the Banana map.
 
 === Charts ===
 All benchmarks ran inside a newly spawned JVM. there was a warmup round prior to each one.
